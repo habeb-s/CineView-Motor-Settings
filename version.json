@@ -1,0 +1,11 @@
+{
+  "version": "2026.12.14.2",
+  "sha256": "e9c29c495b9f0199116e0c0c5483055a9ede4e8ee6ef41b93c37e90934427f0a",
+  "bytes": 479936,
+  "tv_bouquets": 50,
+  "services": 16764,
+  "adult_reference_set": 79,
+  "removed_bouquet_entries": 96,
+  "removed_db_services": 80,
+  "restore_sha256": "d301bad28d0d7d6a56aa58a1d2ea6143d85aa3d386fc1a0de80e1a40ff7317e9"
+}
