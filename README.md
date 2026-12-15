@@ -21,12 +21,13 @@ Built for motorized and multi-satellite systems, CineView brings together thousa
 
 ## Latest Release
 
-**Version 2026.12.15.2**
+**Version 2026.12.15.3**
 
 - 62 organized bouquets
 - Over 16,700 services in the channel database
 - Updated satellite and transponder information
 - Improved sports and movie collections
+- Expanded MyHD on Badr 26°E: 23 channels organized into MBC HD / GOBX and FilmBox & Entertainment, without duplicate entries in the main Badr bouquet.
 
 ## Smart Installation
 
@@ -35,6 +36,14 @@ Run the following command through your receiver's terminal:
 ```sh
 wget -O /tmp/cineview-installer.sh https://raw.githubusercontent.com/habeb-s/CineView-Motor-Settings/main/installer.sh && sh /tmp/cineview-installer.sh
 ```
+
+## Backup & Restore
+
+The installer automatically backs up your existing channel settings, verifies the downloaded package, and requests an Enigma2 GUI restart without rebooting the receiver. Save the direct restore command printed by the installer. It includes your exact backup path and can be used to restore your previous channel list without a menu. Local OpenWebif is required.
+
+## Documentation
+
+[English / العربية](docs/index.html)
 
 ## Our Philosophy
 
