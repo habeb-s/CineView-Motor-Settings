@@ -1,12 +1,9 @@
 {
-  "version": "2026.12.15",
-  "sha256": "c509a0535b8703833fe87f6feb5541b3c8b9f1103fc1c255723821df24cff99d",
-  "bytes": 479168,
-  "tv_bouquets": 60,
+  "version": "2026.12.15.2",
+  "edition": "public",
+  "sha256": "a232a9ee6644ab9c198f1439363ffc650b3e948c03e004ea3c9a211c8634ab49",
+  "bytes": 463543,
+  "tv_bouquets": 62,
   "services": 16710,
-  "adult_reference_set": 79,
-  "removed_bouquet_entries": 96,
-  "removed_db_services": 80,
-  "restore_sha256": "d301bad28d0d7d6a56aa58a1d2ea6143d85aa3d386fc1a0de80e1a40ff7317e9",
-  "additional_excluded_services": 54
+  "restore_sha256": "d301bad28d0d7d6a56aa58a1d2ea6143d85aa3d386fc1a0de80e1a40ff7317e9"
 }
