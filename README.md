@@ -41,10 +41,6 @@ wget -O /tmp/cineview-installer.sh https://raw.githubusercontent.com/habeb-s/Cin
 
 The installer automatically backs up your existing channel settings, verifies the downloaded package, and requests an Enigma2 GUI restart without rebooting the receiver. Save the direct restore command printed by the installer. It includes your exact backup path and can be used to restore your previous channel list without a menu. Local OpenWebif is required.
 
-## Documentation
-
-[English / العربية](docs/index.html)
-
 ## Our Philosophy
 
 Less clutter. Better organization. Effortless navigation.
