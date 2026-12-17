@@ -94,6 +94,10 @@ Less clutter. Better organization. Effortless navigation.
 
 CineView Motor Settings is more than a channel list — it is a thoughtfully organized satellite experience built for enthusiasts who value precision, simplicity, and quality.
 
-**Designed & Organized by habeb-s © 2026**
+## Acknowledgments
+
+Special thanks to [@ciefp](https://github.com/ciefp) for his valuable contribution to the Enigma2 satellite community and for the original satellite settings that served as the foundation for the CineView channel collections.
+
+**CineView bouquet organization, interface design and plugin development by habeb-s © 2026.**
 
 *CineView — Elevate Your Satellite Experience.*
