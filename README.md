@@ -10,8 +10,6 @@ Built for fixed-dish, motorized and multi-satellite systems, CineView brings tog
 
 Install, update and restore all four CineView editions directly from your Enigma2 receiver using the new Settings Manager plugin.
 
-![CineView Settings Manager 1.0.0](docs/media/cineview-1.0.0-en.png)
-
 ```sh
 wget -O /tmp/cineview-manager.sh https://raw.githubusercontent.com/habeb-s/CineView-Motor-Settings/main/plugin/installer.sh && sh /tmp/cineview-manager.sh
 ```
@@ -23,8 +21,6 @@ Restart the Enigma2 GUI, then open **CineView Settings Manager** from the Plugin
 - **Blue:** Open Backup Manager.
 - **MENU in Backup Manager:** Lock or unlock any selected backup. Multiple protected backups are excluded from the five-ordinary-backup retention limit and cannot be deleted until unlocked.
 - Signed release manifests and package integrity verification protect the download process.
-
-Forum announcements: [Arabic](docs/announcement-ar.md) · [English](docs/announcement-en.md)
 
 ## Key Features
 
