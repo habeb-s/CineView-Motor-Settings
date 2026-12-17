@@ -4,7 +4,7 @@
 
 CineView Motor Settings is a professionally organized satellite channel collection designed for Enigma2 receivers, delivering a refined, intuitive, and efficient television browsing experience.
 
-Built for motorized and multi-satellite systems, CineView brings together thousands of satellite services into carefully structured bouquets, eliminating unnecessary clutter and making your favorite channels easier to find.
+Built for fixed-dish, motorized and multi-satellite systems, CineView brings together thousands of satellite services into carefully structured bouquets, eliminating unnecessary clutter and making your favorite channels easier to find.
 
 ## Key Features
 
@@ -21,17 +21,48 @@ Built for motorized and multi-satellite systems, CineView brings together thousa
 
 ## Latest Release
 
-**Version 2026.12.15.3**
+**Version 2026.12.17.5**
 
-- 62 organized bouquets
-- Over 16,700 services in the channel database
-- Updated satellite and transponder information
-- Improved sports and movie collections
-- Expanded MyHD on Badr 26°E: 23 channels organized into MBC HD / GOBX and FilmBox & Entertainment, without duplicate entries in the main Badr bouquet.
+- Four editions built from one unified satellite database.
+- Redesigned satellite favorites with the ◈ prefix and shorter main bouquets.
+- Refined sports, movies, entertainment, news, documentaries and regional sections.
+- Updated MyHD, Thmanyah, ATV Al-Adalah and CANAL+ SPORT 6 service organization.
+- Public editions use the same verified channel layout for each included satellite.
+
+## Choose Your Edition
+
+| Edition | Satellite coverage | TV bouquets | Database services |
+|---|---|---:|---:|
+| **CineView Duo** | Badr 26°E • Nilesat 7°W/8°W | 15 | 1,623 |
+| **CineView Trio** | Duo + Hot Bird 13°E | 22 | 3,177 |
+| **CineView Quad** | Trio + Eutelsat 16°E | 29 | 4,458 |
+| **CineView Motor** | Full motorized satellite collection | 74 | 16,705 |
+
+Duo, Trio and Quad include all seven organized satellite bouquets for each selected satellite, plus the project information bouquet. They use a filtered channel database while retaining the complete satellite/transponder definition file.
 
 ## Smart Installation
 
-Run the following command through your receiver's terminal:
+Choose the corresponding command and run it through your receiver terminal. The installer replaces existing channel lists after creating a backup.
+
+### CineView Duo
+
+```sh
+wget -O /tmp/cineview-installer.sh https://raw.githubusercontent.com/habeb-s/CineView-Motor-Settings/main/editions/duo/installer.sh && sh /tmp/cineview-installer.sh
+```
+
+### CineView Trio
+
+```sh
+wget -O /tmp/cineview-installer.sh https://raw.githubusercontent.com/habeb-s/CineView-Motor-Settings/main/editions/trio/installer.sh && sh /tmp/cineview-installer.sh
+```
+
+### CineView Quad
+
+```sh
+wget -O /tmp/cineview-installer.sh https://raw.githubusercontent.com/habeb-s/CineView-Motor-Settings/main/editions/quad/installer.sh && sh /tmp/cineview-installer.sh
+```
+
+### CineView Motor
 
 ```sh
 wget -O /tmp/cineview-installer.sh https://raw.githubusercontent.com/habeb-s/CineView-Motor-Settings/main/installer.sh && sh /tmp/cineview-installer.sh

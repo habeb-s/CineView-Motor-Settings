@@ -1,9 +1,9 @@
 {
-  "version": "2026.12.15.3",
+  "version": "2026.12.17.5",
   "edition": "public",
-  "sha256": "1fb23c7b78ef51b7fb62ee6a0632715244634fd41108aca78fdb3e0917a01389",
-  "bytes": 463580,
-  "tv_bouquets": 62,
-  "services": 16710,
+  "sha256": "fcd5309c72366e31e213ef76b031d29d6ea9294cded28cdbc914eb585f2da385",
+  "bytes": 450210,
+  "tv_bouquets": 74,
+  "services": 16705,
   "restore_sha256": "d301bad28d0d7d6a56aa58a1d2ea6143d85aa3d386fc1a0de80e1a40ff7317e9"
 }

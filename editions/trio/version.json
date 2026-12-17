@@ -1,0 +1,10 @@
+{
+  "version": "2026.12.17.5",
+  "edition": "trio",
+  "sha256": "6ee6b2e2c12563f4fce6b4437693c384353ce1c340a99eda3557f7e457f54817",
+  "bytes": 98562,
+  "tv_bouquets": 22,
+  "services": 3177,
+  "restore_sha256": "d301bad28d0d7d6a56aa58a1d2ea6143d85aa3d386fc1a0de80e1a40ff7317e9",
+  "satellite_bouquets": 21
+}

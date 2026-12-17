@@ -1,0 +1,10 @@
+{
+  "version": "2026.12.17.5",
+  "edition": "quad",
+  "sha256": "1c7d7f8bcfda51f2f33bbf78932bdbd892d729c757479b36efd7497ab7df9b60",
+  "bytes": 127955,
+  "tv_bouquets": 29,
+  "services": 4458,
+  "restore_sha256": "d301bad28d0d7d6a56aa58a1d2ea6143d85aa3d386fc1a0de80e1a40ff7317e9",
+  "satellite_bouquets": 28
+}
