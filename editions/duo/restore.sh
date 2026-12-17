@@ -60,6 +60,34 @@ while IFS= read -r n; do
 done < "$WORK/members"
 mkdir "$WORK/previous" "$WORK/current"
 tar -xf "$ARCHIVE" -C "$WORK/previous" || fail 'Extraction failed.'
+# Never remove a satellite that is configured in the current tuner settings.
+python3 - "$WORK/previous" <<'CINEVIEW_XML' || fail 'Cannot preserve configured orbital positions; no files changed.'
+import sys, re, os, copy, xml.etree.ElementTree as ET
+from pathlib import Path
+base=Path(sys.argv[1])
+settings=Path("/etc/enigma2/settings").read_text(errors="replace")
+required=set(map(int,re.findall(r"(?m)^config\.Nims\.\d+\.advanced\.sat\.(\d+)\.",settings)))
+required.update(int(x) for x in re.findall(r"(?m)^config\.Nims\.\d+\.(?:diseqc[ABCD]|advanced\.sats|lastsatrotorposition)=(\d+)$",settings))
+required={p%3600 for p in required}
+paths=("etc/tuxbox/satellites.xml","etc/enigma2/satellites.xml")
+prior={}
+for name in paths:
+    p=Path("/")/name
+    if p.is_file():
+        for sat in ET.parse(p).getroot().findall("sat"):
+            prior[(int(sat.attrib["position"])%3600)]=sat
+for name in paths:
+    p=base/name
+    if not p.is_file():continue
+    tree=ET.parse(p)
+    root=tree.getroot()
+    positions={(int(s.attrib["position"])%3600) for s in root.findall("sat")}
+    missing=(required & prior.keys())-positions
+    if missing:
+        for pos in sorted(missing):root.append(copy.deepcopy(prior[pos]))
+        tree.write(str(p),encoding="UTF-8",xml_declaration=True)
+        print("Preserved configured orbital positions during restore:",", ".join(map(str,sorted(missing))))
+CINEVIEW_XML
 for n in lamedb bouquets.tv bouquets.radio; do [ -s "$WORK/previous/etc/enigma2/$n" ] || fail "Missing $n"; done
 wget -qO "$WORK/about" http://127.0.0.1/web/about && grep -q e2about "$WORK/about" || fail 'Local OpenWebif unavailable.'
 set -- etc/enigma2/lamedb etc/enigma2/bouquets.tv etc/enigma2/bouquets.radio
